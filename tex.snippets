@@ -1,0 +1,375 @@
+snippet beg "Begin Block"
+\begin{$1}
+	$0
+\end{$1}
+endsnippet
+
+snippet chap "Chapter"
+\chapter{$1}$0
+endsnippet
+
+snippet chap* "Chapter numberless"
+\chapter*{$1}$0
+endsnippet
+
+snippet sec "Section"
+\section{$1}$0
+endsnippet
+
+snippet sec* "Section numberless"
+\section*{$1}$0
+endsnippet
+
+snippet ssec "Subsection"
+\subsection{$1}$0
+endsnippet
+
+snippet ssec* "Subsection numberless"
+\subsection*{$1}$0
+endsnippet
+
+snippet km "Inline math" i
+$${1}$${0}
+endsnippet
+
+snippet dm "Display math"
+\[
+	${1}
+\]${0}
+endsnippet
+
+snippet bb "Mathbb" i
+\mathbb{$1}$0
+endsnippet
+
+snippet cal "Mathcal" i
+\mathcal{$1}$0
+endsnippet
+
+snippet sq "Squared" i
+^2
+endsnippet
+
+snippet pw "Power" i
+^{$1}$0
+endsnippet
+
+snippet _ "Subindex" i
+_{$1}$0
+endsnippet
+
+snippet inv "Inverse" i
+^{-1}
+endsnippet
+
+snippet abs "Absolute" i
+|$1|$0
+endsnippet
+
+snippet sqrt "Square root" i
+\sqrt{$1}$0
+endsnippet
+
+snippet gat "Gather"
+\begin{gather*}
+	$1
+\end{gather*}
+$0
+endsnippet
+
+snippet ll "Curly brackets" i
+\\\{$1\\\}$0
+endsnippet
+
+snippet x. "Product dot" i
+\cdot
+endsnippet
+
+snippet ... "Dots" i
+\ldots
+endsnippet
+
+snippet h. "Horizontal points" i
+\cdots
+endsnippet
+
+snippet v. "Vertical points" i
+\vdots
+endsnippet
+
+snippet d. "Diagonal points" i
+\ddots
+endsnippet
+
+snippet vec "Vector" i
+\overrightarrow{$1}$0
+endsnippet
+
+snippet bar "Overline" i
+\overline{$1}$0
+endsnippet
+
+snippet overb "Overbrace" i
+\overbrace{$1}^{$2} $0
+endsnippet
+
+snippet underb "Underbrace" i
+\underbrace{$1}_{$2} $0
+endsnippet
+
+snippet overs "Overset" i
+\overset{$1}{$2} $0
+endsnippet
+
+snippet unders "Underset" i
+\underset{$1}{$2} $0
+endsnippet
+
+snippet hat "Hat" i
+\hat{$1}$0
+endsnippet
+
+snippet til "Tilde" i
+\tilde{$1}$0
+endsnippet
+
+snippet rm "Mathrm" i
+\mathrm{$1}$0
+endsnippet
+
+snippet it "Italic" i
+\textit{$1}$0
+endsnippet
+
+snippet tq "Tal que" i
+\text{ t.q. }
+endsnippet
+
+snippet tf "Therefore" i
+\therefore
+endsnippet
+
+snippet mod "Modulo" i
+\; (\mathrm{mod} \; $1)$0
+endsnippet
+
+snippet sum "Sum" i
+\sum_{$1}^{$2} $0
+endsnippet
+
+snippet prod "Product" i
+\prod_{$1}^{$2} $0
+endsnippet
+
+snippet int "Integral" i
+\int_{$1}^{$2} $0
+endsnippet
+
+snippet aa "a con tilde" i
+\'{a}
+endsnippet
+
+snippet ee "e con tilde" i
+\'{e}
+endsnippet
+
+snippet ii "i con tilde" i
+\'{i}
+endsnippet
+
+snippet oo "a con tilde" i
+\'{o}
+endsnippet
+
+snippet uu "u con tilde" i
+\'{u}
+endsnippet
+
+snippet AA "A con tilde" i
+\'{A}
+endsnippet
+
+snippet EE "E con tilde" i
+\'{E}
+endsnippet
+
+snippet II "I con tilde" i
+\'{I}
+endsnippet
+
+snippet OO "O con tilde" i
+\'{O}
+endsnippet
+
+snippet UU "U con tilde" i
+\'{U}
+endsnippet
+
+snippet nn "enne" i
+\~{n}
+endsnippet
+
+snippet NN "Enne" i
+\~{N}
+endsnippet
+
+snippet alp "alpha" i
+\alpha
+endsnippet
+
+snippet bet "beta" i
+\beta
+endsnippet
+
+snippet eps "epsilon" i
+\varepsilon
+endsnippet
+
+snippet ph "ph" i
+\varphi
+endsnippet
+
+snippet ome "omega" i
+\omega
+endsnippet
+
+snippet Ome "Omega" i
+\Omega
+endsnippet
+
+snippet sig "sigma" i
+\sigma
+endsnippet
+
+snippet Sig "Sigma" 
+\Sigma
+endsnippet
+
+snippet lim "Limit" i
+\lim_{$1} $0
+endsnippet
+
+snippet // "Fraction" i
+\frac{$1}{$2}$0
+endsnippet
+
+snippet fak "faktor" i
+\faktor{$1}{$2}$0
+endsnippet
+
+snippet paren "Big parenthesis" i
+\left$1 $3 \right$2 $0
+endsnippet
+
+snippet ( "Auto-open parenthesis" iA
+($1)$0
+endsnippet
+
+snippet <> "Angle brackets" iA
+\gen{$1}$0
+endsnippet
+
+snippet inf "Infinity" i
+\infty
+endsnippet
+
+snippet esp "Esperanza" i
+\mathbb{E}($1)$0
+endsnippet
+
+snippet var "Varianza" i
+\mathrm{Var}($1)$0
+endsnippet
+
+snippet funcdef "Function definition" i
+\begin{align*}
+	${1}: ${2} & \to ${3} \\\\
+	${4} & \mapsto ${5}
+\end{align*}${0}
+endsnippet
+
+snippet txt "Text" i
+\text{$1}$0
+endsnippet
+
+snippet box "Tcolorbox"
+\begin{tcolorbox}[title=$1]
+	$2
+\end{tcolorbox}$0
+endsnippet
+
+snippet items "Itemize"
+\begin{itemize}
+	\item $1
+\end{itemize}$0
+endsnippet
+
+snippet enum "Enumerate"
+\begin{enumerate}
+	\item $1
+\end{enumerate}$0
+endsnippet
+
+global !p
+def create_matrix_placeholders(snip):
+	# Create anonymous snippet body
+	anon_snippet_body = ""
+
+	# Get start and end line number of expanded snippet
+	start = snip.snippet_start[0]
+	end = snip.snippet_end[0]
+
+	# Append current line into anonymous snippet
+	for i in range(start, end + 1):
+		anon_snippet_body += snip.buffer[i]
+		anon_snippet_body += "" if i == end else "\n"
+
+	# Delete expanded snippet line till second to last line
+	for i in range(start, end):
+		del snip.buffer[start]
+
+	# Empty last expanded snippet line while preserving the line
+	snip.buffer[start] = ''
+
+	# Expand anonymous snippet
+	snip.expand_anon(anon_snippet_body)
+
+def create_matrix(cols, rows, sep, start, end):
+	res = ""
+	placeholder = 1
+	for _ in range(0, int(rows)):
+		res += start + f"${placeholder} "
+		placeholder += 1
+		for _ in range(0, int(cols) - 1):
+			res += sep + f" ${placeholder} "
+			placeholder += 1
+		res += end
+	return res[:-1]
+endglobal
+
+post_jump "create_matrix_placeholders(snip)"
+snippet 'mat(\d+)x(\d+)' "Matrix" ir
+\begin{bmatrix}
+`!p
+snip.rv = create_matrix(match.group(2), match.group(1), "&", "\t", "\\\\\\\\\n")
+`$0
+\end{bmatrix}
+endsnippet
+
+post_jump "create_matrix_placeholders(snip)"
+snippet 'det(\d+)x(\d+)' "Determinant" ir
+\begin{vmatrix}
+`!p
+snip.rv = create_matrix(match.group(2), match.group(1), "&", "\t", "\\\\\\\\\n")
+`$0
+\end{vmatrix}
+endsnippet
+
+post_jump "create_matrix_placeholders(snip)"
+snippet 'tab(\d+)x(\d+)' "Table" ir
+\begin{tabular}{`!p snip.rv = "|".join(["c"]*int(match.group(2)))`}
+`!p
+snip.rv = create_matrix(match.group(2), match.group(1), "&", "\t", "\\\\\\\\\n")
+`$0
+\end{tabular}
+endsnippet
